@@ -1,0 +1,9 @@
+[crawler]
+start_date = "2024-01-10"
+end_date = "2024-01-11"
+output_csv = "data/sberbank_test_20240110_20240111.csv"
+max_pages = 5
+user_agent = "SberbankNewsCrawler/0.1 (+https://example.com)"
+rate_limit_rps = 1
+respect_robots = true
+request_timeout = 20

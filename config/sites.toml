@@ -1,0 +1,24 @@
+[[sites]]
+id = "moex"
+name = "MOEX News"
+base_url = "https://www.moex.com"
+list_url = "https://www.moex.com/ru/news/?page={page}"
+rss_url = "https://www.moex.com/ru/news/rss/"
+
+[[sites]]
+id = "cbr"
+name = "CBR Press"
+base_url = "https://www.cbr.ru"
+list_url = "https://www.cbr.ru/news/"
+search_url = "https://www.cbr.ru/search/"
+xml_news_url = "https://www.cbr.ru/scripts/XML_News.asp"
+rss_urls = [
+  "https://www.cbr.ru/rss/eventrss",
+  "https://www.cbr.ru/rss/RssPress"
+]
+
+[[sites]]
+id = "banki"
+name = "Banki.ru Research"
+base_url = "https://www.banki.ru"
+list_url = "https://www.banki.ru/news/research/?page={page}"
